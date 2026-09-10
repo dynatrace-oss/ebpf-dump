@@ -1,6 +1,10 @@
-> ⚠️ **Archived**
->
-> This project is no longer actively maintained. The repository remains available for reference, but no additional features, fixes, or support should be expected.
+> [!WARNING]
+> This repository is archived and is no longer actively maintained. It is an
+> experimental Kubernetes traffic-capture operator and is not a component of
+> `nettracer-bpf`, `eBPF-Discovery`, or `ebpf-common`. It is not covered by
+> Dynatrace commercial support. The deployment instructions below are retained
+> for historical reference and should not be interpreted as a recommendation
+> for production use.
 
 # ebpfdump
 
